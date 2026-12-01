@@ -1,4 +1,4 @@
-# Urban-vs-Rural-
+# Urban-vs-Rural
 Urban vs Rural Inequality in the US (2023)
 
 **Live dashboard:** [View on Tableau Public] https://public.tableau.com:9443/views/UrbanvsRuralinequality/Dashboard1?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
